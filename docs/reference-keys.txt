@@ -1,4 +1,3 @@
-invitation-to-collaboration
 scrub
 navigating-this-lesson
 learning-objectives

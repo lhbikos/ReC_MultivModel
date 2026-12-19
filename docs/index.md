@@ -1,7 +1,7 @@
 --- 
 title: "ReCentering Psych Stats: Multivariate Modeling"
 author: "Lynette H. Bikos, PhD, ABPP"
-date: "24 Nov 2026" 
+date: "18 Dec 2026" 
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: STATSnMETH.bib #This is my own bibtex file from my Zotero account. If this file is not in the project folder there will be an error and the book will not build.
@@ -35,7 +35,7 @@ To additional volumes in the ReCentering Psych Stats series include its [base vo
 
 # PREFACE {-}
 
-**If you are viewing this document, you should know that it is perpetually-in-progress. Early drafts are released for the purpose teaching classes and gaining formative feedback from a host of stakeholders. Although 2024 is considered the publication date, updates are occasionally made. The document was last updated on 24 Nov 2026**.  Throughout the OER are sceencasted lectures. When updating the book, the text is updated first and lectures are updated as time is available. If there is a discrepancy, the test will be the most current. Finally, R and R packages are dynamic. It is quite possible that a package will change and the script presented in this OER is no longer functional. Please leave feedback on the [GitHub repo](https://github.com/lhbikos/ReC_MultivModel/tree/main) or send an email to recenterpsychstats@gmail.com.
+**If you are viewing this document, you should know that it is perpetually-in-progress. Early drafts are released for the purpose teaching classes and gaining formative feedback from a host of stakeholders. Although 2024 is considered the publication date, updates are occasionally made. The document was last updated on 18 Dec 2026**.  Throughout the OER are sceencasted lectures. When updating the book, the text is updated first and lectures are updated as time is available. If there is a discrepancy, the test will be the most current. Finally, R and R packages are dynamic. It is quite possible that a package will change and the script presented in this OER is no longer functional. Please leave feedback on the [GitHub repo](https://github.com/lhbikos/ReC_MultivModel/tree/main) or send an email to recenterpsychstats@gmail.com.
 
 [Screencasted Lecture Link](https://youtu.be/yy0z85Wla7o)
 
@@ -54,8 +54,11 @@ In this OER, research vignettes will be from recently published articles where:
 
 In training for multicultural competence, the saying, "A fish doesn't know that it's wet" is often used to convey the notion that we are often unaware of our own cultural characteristics. In recent months and years, there has been an increased awakening to the institutional and systemic racism that our systems are perpetuating. Queuing from the water metaphor, I am hopeful that a text that is recentered in the ways I have described can contribute to *changing the water* in higher education and in the profession of psychology.
 
-## Invitation to Collaboration
+## Invitation to Collaboration {-}
 As of this writing my (Lynette Bikos) career has taken me away from the teaching statistics, psychometrics, and research methods. Across the three volumes of ReCentering Psych Stats, there were chapters that I regret not writing. If this approach to teaching statistics is appealing to you and you would like to contribute, please contact me directly.
+
+## AI Disclosure Statement {-}
+As of January 1, 2027, all chapters and lessons in this OER were written before generative AI became a routine part of my workflow. Earlier code relied heavily on web searches across tutorials and community Q&A sites such as Stack Exchange and Stack Overflow. During revisions and updates, I am using AI to diagnose and replace deprecated code, troubleshoot book rendering, locate vignettes, draft or refine definitions, and interpret statistical output (often through dialogic exchanges with Gemeni). All prose reflects my own authorship and editorial judgment rather than unedited AI generation. Guest authors are expected to follow these same practices.
 
 ## Copyright with Open Access {-}
 
